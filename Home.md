@@ -1,1 +1,1 @@
-Welcome to the hydra-eventsourcing wiki!
+Hydra event sourcing is a service that has the rule of orchestrating the events dispatched by Mediator handler by listening integration events in the message queue and persisting on data base as well as provide an interface to get the events by Aggregate Id
