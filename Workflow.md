@@ -1,1 +1,0 @@
-![alt text](https://github.com/AlexandreYembo/hydra-eventsourcing/blob/master/ES-Architecture.png)
