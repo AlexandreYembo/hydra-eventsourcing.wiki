@@ -1,0 +1,1 @@
+![alt text](https://github.com/AlexandreYembo/hydra-customers/blob/main/Customer_Architecture.png)
